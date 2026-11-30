@@ -1,0 +1,11 @@
+body {
+font-family: Arial, sans-serif;
+margin: 30px;
+}
+hi {
+color: navy;
+}
+button {
+padding: 10px;
+cursor: pointer;
+}
